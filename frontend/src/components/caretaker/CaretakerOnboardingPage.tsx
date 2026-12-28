@@ -171,7 +171,7 @@ export function CaretakerOnboardingPage() {
           ))}
         </fieldset>
         <fieldset>
-          <legend>Pune areas you serve</legend>
+          <legend>Areas you serve</legend>
           <div className="onboarding-check-grid">
             {areasQuery.data.map((area) => (
               <label className="check-label" key={area.id}>

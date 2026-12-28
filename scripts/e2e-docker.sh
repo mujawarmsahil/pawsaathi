@@ -21,7 +21,7 @@ compose up -d --build --wait
 trap 'compose down' EXIT
 
 compose exec -T mysql sh -c \
-  'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql -uroot pawsaathi_pune' \
+  'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql -uroot pawsaathi' \
   < backend/src/test/resources/phase0-e2e-seed.sql
 
 cd frontend

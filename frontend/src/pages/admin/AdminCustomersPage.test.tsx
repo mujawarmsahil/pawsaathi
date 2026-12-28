@@ -16,7 +16,7 @@ const customers: AdminCustomer[] = [
     phone: '9876543210',
     photoUrl: null,
     status: 'ACTIVE',
-    area: 'Baner, Pune',
+    area: 'Baner',
     registeredAt: '2026-08-14T10:00:00Z',
     updatedAt: '2026-09-02T10:00:00Z',
     pets: [
@@ -51,7 +51,7 @@ const customers: AdminCustomer[] = [
     phone: '9988776655',
     photoUrl: 'https://example.test/asha.jpg',
     status: 'ACTIVE',
-    area: 'Aundh, Pune',
+    area: 'Aundh',
     registeredAt: '2026-08-10T10:00:00Z',
     updatedAt: '2026-09-03T10:00:00Z',
     pets: [

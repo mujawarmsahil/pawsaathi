@@ -38,7 +38,7 @@ INSERT INTO bookings
 VALUES
     (@customer_ananya, @caretaker_priya, @pet_bruno, @service_walking,
      '2026-10-20 08:00:00', '2026-10-20 09:00:00', 'COMPLETED', 450.00,
-     'Baner, Pune', 'DEV_SEED_REVIEWS:ANANYA');
+     'Baner', 'DEV_SEED_REVIEWS:ANANYA');
 SET @booking_ananya = LAST_INSERT_ID();
 
 INSERT INTO bookings
@@ -47,7 +47,7 @@ INSERT INTO bookings
 VALUES
     (@customer_rohan, @caretaker_arjun, @pet_simba, @service_companionship,
      '2026-10-16 10:00:00', '2026-10-16 12:00:00', 'COMPLETED', 500.00,
-     'Aundh, Pune', 'DEV_SEED_REVIEWS:ROHAN');
+     'Aundh', 'DEV_SEED_REVIEWS:ROHAN');
 SET @booking_rohan = LAST_INSERT_ID();
 
 INSERT INTO bookings
@@ -56,7 +56,7 @@ INSERT INTO bookings
 VALUES
     (@customer_sneha, @caretaker_meera, @pet_coco, @service_short_care,
      '2026-10-13 15:00:00', '2026-10-13 16:00:00', 'COMPLETED', 550.00,
-     'Kothrud, Pune', 'DEV_SEED_REVIEWS:SNEHA');
+     'Kothrud', 'DEV_SEED_REVIEWS:SNEHA');
 SET @booking_sneha = LAST_INSERT_ID();
 
 INSERT INTO reviews

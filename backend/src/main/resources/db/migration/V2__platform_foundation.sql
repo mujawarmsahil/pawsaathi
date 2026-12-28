@@ -50,7 +50,7 @@ CREATE TABLE caretaker_availability (
  INDEX idx_availability_date (caretaker_id, unavailable_date, weekday)
 );
 CREATE TABLE service_areas (
- id BIGINT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100) NOT NULL UNIQUE, city VARCHAR(80) NOT NULL DEFAULT 'Pune', is_active BOOLEAN NOT NULL DEFAULT TRUE
+ id BIGINT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100) NOT NULL UNIQUE, city VARCHAR(80) NOT NULL DEFAULT 'India', is_active BOOLEAN NOT NULL DEFAULT TRUE
 );
 CREATE TABLE booking_status_history (
  id BIGINT AUTO_INCREMENT PRIMARY KEY, booking_id BIGINT NOT NULL, from_status VARCHAR(30), to_status VARCHAR(30) NOT NULL,

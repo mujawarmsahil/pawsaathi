@@ -62,7 +62,7 @@ export function LoginPage() {
 
   return (
     <AuthCard
-      eyebrow="PawSaathi Pune"
+      eyebrow="PawSaathi"
       title="Welcome back."
       description="Sign in to manage your pet-care plans."
     >

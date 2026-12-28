@@ -1,6 +1,6 @@
-# PawSaathi Pune
+# PawSaathi
 
-A pet-care booking MVP for finding local caretakers and arranging walks, play, and short-duration care in Pune.
+A pet-care booking MVP for finding local caretakers and arranging walks, play, and short-duration care.
 
 ## What’s included
 
@@ -70,7 +70,7 @@ Flyway applies database migrations when the API starts. Stop the services with `
 Start MySQL 8.4 and create the database:
 
 ```sql
-CREATE DATABASE pawsaathi_pune CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+CREATE DATABASE pawsaathi CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
 ```
 
 Copy the environment templates:
@@ -80,7 +80,7 @@ cp backend/.env.example backend/.env
 cp frontend/.env.example frontend/.env
 ```
 
-Edit `backend/.env` with your local MySQL connection values and a private `JWT_SECRET` of at least 32 characters. The example uses the MySQL `root` user; a local user with access to `pawsaathi_pune` can be used instead. `frontend/.env` only needs `VITE_API_BASE_URL`, which defaults to `/api`.
+Edit `backend/.env` with your local MySQL connection values and a private `JWT_SECRET` of at least 32 characters. The example uses the MySQL `root` user; a local user with access to `pawsaathi` can be used instead. `frontend/.env` only needs `VITE_API_BASE_URL`, which defaults to `/api`.
 
 In one terminal, load the backend environment and start the API:
 

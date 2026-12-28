@@ -22,9 +22,7 @@ export function SiteHeader({ profileTo }: SiteHeaderProps = {}) {
           <span className="brand-mark">
             <PawPrint size={18} />
           </span>
-          <span>
-            PawSaathi <em>Pune</em>
-          </span>
+          <span>PawSaathi</span>
         </Link>
         <button
           className="menu-button"

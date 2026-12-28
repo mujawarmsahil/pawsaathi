@@ -26,7 +26,7 @@ const profile: AdminCaretakerDetail = {
   rating: 5,
   reviewCount: 1,
   services: [{ id: 1, name: 'Pet sitting', description: 'In-home care', hourlyRate: 500 }],
-  areas: [{ id: 1, name: 'Baner', city: 'Pune' }],
+  areas: [{ id: 1, name: 'Baner', city: 'Test City' }],
   reviews: [
     {
       id: 1,

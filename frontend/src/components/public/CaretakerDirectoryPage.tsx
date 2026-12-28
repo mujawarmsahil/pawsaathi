@@ -75,7 +75,7 @@ export function CaretakerDirectoryPage() {
                 })
               }
             >
-              <option value="">All Pune areas</option>
+              <option value="">All areas</option>
               {areasQuery.data?.map((area) => (
                 <option key={area.id} value={area.name}>
                   {area.name}
@@ -147,7 +147,7 @@ export function CaretakerDirectoryPage() {
         ) : caretakersQuery.data.length === 0 ? (
           <EmptyState
             title="No approved caretakers found"
-            message="Try another Pune area or service, or check back as our local community grows."
+            message="Try another area or service, or check back as our local community grows."
             action={
               <Link className="button" to="/register">
                 Become a caretaker

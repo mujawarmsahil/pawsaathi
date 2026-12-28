@@ -15,7 +15,7 @@ const detail: AdminBookingDetail = {
   durationMinutes: 120,
   hourlyRate: 500,
   totalAmount: 1000,
-  location: 'Baner, Pune',
+  location: 'Baner',
   notes: 'Bruno needs a walk before lunch.',
   cancellationReason: null,
   rating: null,
@@ -82,7 +82,7 @@ describe('admin booking details', () => {
     expect(screen.getByText('Dog · Golden Retriever · 3.5 years')).toBeInTheDocument();
     expect(screen.getByText('Friendly and energetic.')).toBeInTheDocument();
     expect(screen.getByText('2 hr')).toBeInTheDocument();
-    expect(screen.getByText('Baner, Pune')).toBeInTheDocument();
+    expect(screen.getByText('Baner')).toBeInTheDocument();
     expect(screen.getByText('₹1,000')).toBeInTheDocument();
     expect(screen.getByText('Succeeded')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /back to Asha Rao/i })).toHaveAttribute(

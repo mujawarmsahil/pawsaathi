@@ -19,7 +19,7 @@ export function HomePage() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">
-              <i /> Pune’s local pet-care community
+              <i /> Your local pet-care community
             </p>
             <h1>
               A little help.
@@ -38,7 +38,7 @@ export function HomePage() {
             </div>
             <div className="hero-assurance">
               <ShieldCheck size={17} />
-              <span>Thoughtful care, close to home in Pune</span>
+              <span>Thoughtful care, close to home</span>
             </div>
           </div>
           <div className="hero-image-wrap">
@@ -49,7 +49,7 @@ export function HomePage() {
               </span>
               <span>
                 <b>Care that feels like family</b>
-                <small>Made for Pune pet parents</small>
+                <small>Made for local pet parents</small>
               </span>
             </div>
             <div className="photo-stamp">
@@ -172,11 +172,11 @@ export function HomePage() {
               </p>
             </div>
           </div>
-          <div className="pune-card">
+          <div className="community-card">
             <img src={photos.park} alt="A leafy walking path in a city park" />
-            <div className="pune-card-info">
+            <div className="community-card-info">
               <p className="eyebrow">Rooted in your neighbourhood</p>
-              <h3>Pune, one walk at a time.</h3>
+              <h3>Your neighbourhood, one walk at a time.</h3>
               <p>
                 Connecting pet families across Baner, Aundh, Kothrud, Viman Nagar, Kharadi, Koregaon
                 Park, Wakad, and Hadapsar.

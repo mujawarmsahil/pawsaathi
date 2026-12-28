@@ -57,7 +57,7 @@ test('customer registers, adds a pet, browses a caretaker, and requests a bookin
   const date = `${startDate.getFullYear()}-${String(startDate.getMonth() + 1).padStart(2, '0')}-${String(startDate.getDate()).padStart(2, '0')}`;
   await page.getByLabel('Date').fill(date);
   await page.getByLabel('Start time').fill('10:00');
-  await page.getByLabel('Pune address / area').fill('Baner');
+  await page.getByLabel('Address / area').fill('Baner');
 
   const createdBooking = page.waitForResponse(
     (response) =>

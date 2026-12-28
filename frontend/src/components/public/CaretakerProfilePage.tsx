@@ -183,7 +183,7 @@ export function CaretakerProfilePage() {
                 <option value="2">2 hours</option>
                 <option value="4">4 hours</option>
               </select>
-              <label htmlFor="booking-location">Pune address / area</label>
+              <label htmlFor="booking-location">Address / area</label>
               <input id="booking-location" name="location" maxLength={250} required />
               <label htmlFor="booking-notes">Notes for caretaker</label>
               <textarea id="booking-notes" name="notes" rows={3} maxLength={2000} />

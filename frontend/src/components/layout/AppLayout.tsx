@@ -30,9 +30,7 @@ export function AppLayout() {
             <span className="brand-mark">
               <PawPrint size={18} />
             </span>
-            <span>
-              PawSaathi <em>Pune</em>
-            </span>
+            <span>PawSaathi</span>
           </Link>
           <nav className="app-nav" aria-label="Account navigation">
             {links.map(([path, label]) => (

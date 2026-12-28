@@ -37,7 +37,7 @@ CREATE TABLE caretaker_service_areas (
 );
 
 INSERT IGNORE INTO service_areas (name, city)
-SELECT DISTINCT TRIM(area_name), 'Pune'
+SELECT DISTINCT TRIM(area_name), 'India'
 FROM caretaker_profiles cp
 JOIN JSON_TABLE(
     CONCAT('["', REPLACE(REPLACE(cp.service_areas, '"', '\\"'), ',', '","'), '"]'),

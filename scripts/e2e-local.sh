@@ -17,8 +17,8 @@ if [[ "${SPRING_PROFILES_ACTIVE:-dev}" == "prod" ]]; then
   echo "The local E2E seed is forbidden in the production profile." >&2
   exit 1
 fi
-if [[ "${DB_URL:-}" != *"/pawsaathi_pune_phase0"* ]]; then
-  echo "The local E2E seed is restricted to the pawsaathi_pune_phase0 scratch database." >&2
+if [[ "${DB_URL:-}" != *"/pawsaathi_phase0"* ]]; then
+  echo "The local E2E seed is restricted to the pawsaathi_phase0 scratch database." >&2
   exit 1
 fi
 
@@ -36,7 +36,7 @@ if [[ "$ready" != 1 ]]; then
 fi
 
 MYSQL_PWD="${DB_PASSWORD:?Set DB_PASSWORD in backend/.env}" mysql --protocol=tcp \
-  -h 127.0.0.1 -u "${DB_USERNAME:?Set DB_USERNAME in backend/.env}" pawsaathi_pune_phase0 \
+  -h 127.0.0.1 -u "${DB_USERNAME:?Set DB_USERNAME in backend/.env}" pawsaathi_phase0 \
   < backend/src/test/resources/phase0-e2e-seed.sql
 
 cd frontend

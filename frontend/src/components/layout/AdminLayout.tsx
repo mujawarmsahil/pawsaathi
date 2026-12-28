@@ -48,7 +48,7 @@ export function AdminLayout() {
         </main>
       </div>
       <footer className="admin-footer">
-        <Link to="/">PawSaathi Pune</Link> · Administration
+        <Link to="/">PawSaathi</Link> · Administration
       </footer>
     </div>
   );

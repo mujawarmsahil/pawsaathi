@@ -46,7 +46,7 @@ const customer: AdminCustomer = {
   phone: '9876543210',
   photoUrl: null,
   status: 'ACTIVE',
-  area: 'Baner, Pune',
+  area: 'Baner',
   registeredAt: '2026-08-14T10:00:00Z',
   updatedAt: '2026-09-02T10:00:00Z',
   pets: [
@@ -101,7 +101,7 @@ describe('admin customer details', () => {
     renderPage();
 
     expect(await screen.findByRole('heading', { name: 'Riya Deshmukh' })).toBeInTheDocument();
-    expect(screen.getAllByText('Baner, Pune').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Baner').length).toBeGreaterThan(0);
     expect(screen.getAllByText('riya@example.test').length).toBeGreaterThan(0);
     expect(screen.getAllByText('9876543210').length).toBeGreaterThan(0);
     expect(screen.getByRole('heading', { name: 'Bruno' }).closest('article')).toHaveAttribute(

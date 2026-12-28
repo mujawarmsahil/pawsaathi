@@ -46,7 +46,7 @@ describe('caretaker onboarding', () => {
     vi.spyOn(endpoints, 'services').mockResolvedValue([
       { id: 1, name: 'Pet walking', description: 'Walks', hourlyRate: 450 },
     ]);
-    vi.spyOn(endpoints, 'areas').mockResolvedValue([{ id: 1, name: 'Aundh', city: 'Pune' }]);
+    vi.spyOn(endpoints, 'areas').mockResolvedValue([{ id: 1, name: 'Aundh', city: 'Test City' }]);
     const saveProfile = vi.spyOn(endpoints.caretakerSetup, 'saveProfile').mockResolvedValue({
       id: 1,
       userId: 9,

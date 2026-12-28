@@ -116,7 +116,7 @@ function BookingPaymentButton({ booking }: { booking: Booking }) {
         key: paymentOrder.keyId,
         amount: paymentOrder.amount,
         currency: paymentOrder.currency,
-        name: 'PawSaathi Pune',
+        name: 'PawSaathi',
         description: `Booking #${booking.id}`,
         order_id: paymentOrder.orderId,
         prefill: { name: user?.name, email: user?.email },
